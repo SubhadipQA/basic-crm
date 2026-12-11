@@ -1,0 +1,24 @@
+# Implementation Plan
+
+- Task ID:
+- Module:
+- Plan version:
+- Mode: PLAN-ONLY
+- Related requirement IDs:
+- Objective:
+- Current repository findings:
+- Existing functionality to reuse:
+- Proposed behaviour:
+- Proposed files/areas:
+- Database impact:
+- API/UI impact:
+- Permission impact:
+- Module dependency impact:
+- Security/privacy impact:
+- Test plan:
+- Acceptance criteria:
+- Risks and assumptions:
+- Rollback approach:
+- Explicit exclusions:
+- External services/dependencies:
+- Approval requested:

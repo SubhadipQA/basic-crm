@@ -1,0 +1,52 @@
+{
+  "package": "Business Management System \u2014 AI Development Blueprint",
+  "version": "1.0",
+  "status": "Baseline documentation draft; technical details requiring repository inspection are marked TO VERIFY or PROPOSED.",
+  "owner_decisions": {
+    "deployment": "single installation per company",
+    "business_types": [
+      "goods/product",
+      "services"
+    ],
+    "foundation": "Laravel CRM hybrid, subject to Phase 0 suitability inspection",
+    "ai_authority": "approval mode",
+    "ui": "adapt existing Laravel CRM UI",
+    "git": "local only initially; no remote push",
+    "agents": "one agent, sequential roles",
+    "docker": "required"
+  },
+  "files": [
+    "AGENTS.md",
+    "README.md",
+    "docs/00-governance/AI-WORKFLOW.md",
+    "docs/00-governance/APPROVAL-REGISTER.md",
+    "docs/00-governance/DECISION-LOG.md",
+    "docs/00-governance/TRACEABILITY-MATRIX.md",
+    "docs/01-product/BRD.md",
+    "docs/01-product/FRD.md",
+    "docs/01-product/PRODUCT-OVERVIEW.md",
+    "docs/01-product/USER-STORIES-ACCEPTANCE.md",
+    "docs/02-architecture/ARCHITECTURE.md",
+    "docs/02-architecture/DATA-MODEL.md",
+    "docs/02-architecture/MODULE-MANAGEMENT.md",
+    "docs/02-architecture/ROLES-PERMISSIONS.md",
+    "docs/02-architecture/UI-DESIGN-SYSTEM.md",
+    "docs/03-modules/HR-PAYROLL.md",
+    "docs/03-modules/INDIAN-FINANCE-GST.md",
+    "docs/03-modules/PRODUCTS.md",
+    "docs/03-modules/QUOTATIONS.md",
+    "docs/03-modules/SALES-CRM.md",
+    "docs/04-quality-security/SECURITY-REQUIREMENTS.md",
+    "docs/04-quality-security/TEST-CASE-TEMPLATE.md",
+    "docs/04-quality-security/TEST-STRATEGY.md",
+    "docs/05-operations/API-STANDARDS.md",
+    "docs/05-operations/LOCAL-DOCKER-GIT.md",
+    "docs/05-operations/PHASE-0-INSPECTION-PROMPT.md",
+    "docs/05-operations/README-AGENT-START.md",
+    "docs/05-operations/README-OPERATIONS.md",
+    "docs/templates/CHANGE-REQUEST.md",
+    "docs/templates/COMPLETION-REPORT.md",
+    "docs/templates/IMPLEMENTATION-PLAN.md",
+    "docs/templates/RELEASE-CHECKLIST.md"
+  ]
+}
